@@ -1,5 +1,6 @@
-name="basant"
-print(f"welcome {name}")
+firstname="basant"
+print(f"welcome {firstname}")
 
 sentence="hi {}"
-print(sentence.format(name))
+print(sentence.format(firstname))
+
